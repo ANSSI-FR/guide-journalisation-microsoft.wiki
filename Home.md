@@ -1,1 +1,1 @@
-Ce dépôt hébergera le contenu technique d'un guide à paraître.
+Ce dépôt hébergera le contenu technique d'un guide à paraître mi-2021.
